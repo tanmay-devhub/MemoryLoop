@@ -322,6 +322,8 @@ MemoryLoop/
 ```
 
 ---
+---
+
 
 ## What I Learned
 
@@ -330,6 +332,8 @@ Building MemoryLoop revealed that the most dangerous LLM failure mode is high-co
 Integrating Gemini as a precision judge revealed an important prompt engineering insight: the same model produces dramatically different output quality depending on whether it is prompted as a conversational assistant or as a specialized data pipeline component. Framing Gemini as a "training data generator" rather than a "helpful assistant" and enforcing strict output constraints via system prompt produced corrections that were significantly more specific and actionable than unguided generation.
 
 ---
+
+Project in progress
 
 ## License
 
